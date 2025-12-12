@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Любимые фильмы и сериалы</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2980b9;
+            padding-bottom: 10px;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .movie, .series {
+            display: flex;
+            align-items: center;
+        }
+        .poster {
+            width: 100px;
+            height: 150px;
+            margin-right: 20px;
+            object-fit: cover;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .details {
+            max-width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Мои любимые фильмы и сериалы</h1>
+    </header>
+
+    <section>
+        <h2>Фильмы</h2>
+        <ul>
+            <li class="movie">
+                <img src="https://via.placeholder.com/100x150?text=Фильм+1" alt="Постер фильма 1" class="poster" />
+                <div class="details">
+                    <h3>Название фильма 1</h3>
+                    <p>Жанр: фантастика, приключения</p>
+                    <p>Год: 2020</p>
+                    <p>Описание: Захватывающий фильм о приключениях героев в будущем.</p>
+                </div>
+            </li>
+            <li class="movie">
+                <img src="https://via.placeholder.com/100x150?text=Фильм+2" alt="Постер фильма 2" class="poster" />
+                <div class="details">
+                    <h3>Название фильма 2</h3>
+                    <p>Жанр: драма, триллер</p>
+                    <p>Год: 2018</p>
+                    <p>Описание: Напряжительный сюжет о борьбе за выживание.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Сериалы</h2>
+        <ul>
+            <li class="series">
+                <img src="https://via.placeholder.com/100x150?text=Сериал+1" alt="Постер сериала 1" class="poster" />
+                <div class="details">
+                    <h3>Название сериала 1</h3>
+                    <p>Жанр: мелодрама, фантастика</p>
+                    <p>Год: 2019-2021</p>
+                    <p>Описание: История о любви и приключениях в альтернативной реальности.</p>
+                </div>
+            </li>
+            <li class="series">
+                <img src="https://via.placeholder.com/100x150?text=Сериал+2" alt="Постер сериала 2" class="poster" />
+                <div class="details">
+                    <h3>Название сериала 2</h3>
+                    <p>Жанр: криминал, драма</p>
+                    <p>Год: 2015-2018</p>
+                    <p>Описание: Следствие раскрывает запутанные дела в мегаполисе.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+</body>
+</html>
